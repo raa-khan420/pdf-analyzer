@@ -1,0 +1,49 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual Environments ──
+venv/
+env/
+.env/
+.venv/
+ENV/
+
+# ── Environment Variables (NEVER commit API keys!) ──
+.env
+.env.local
+.env.production
+*.env
+
+# ── IDE / Editor ──
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# ── Flask ──
+instance/
+.webassets-cache
+flask_session/
+
+# ── Uploaded Files ──
+uploads/
+*.pdf
+!Career_Tips_for_Developers.pdf
+
+# ── Logs ──
+*.log
+logs/
+
+# ── OS ──
+.DS_Store
+desktop.ini
